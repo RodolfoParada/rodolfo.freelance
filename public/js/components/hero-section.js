@@ -205,7 +205,6 @@
     container.appendChild(metricsBlock);
 
     /* 5. Cierre: CTA Directo */
-    container.appendChild(k.el("cta-banner", "hero-cta"));
 
     section.appendChild(container);
     host.replaceChildren(section);

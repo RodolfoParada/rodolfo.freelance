@@ -62,6 +62,12 @@ h3 {
   .section:has(.card--accordion) {
     scroll-snap-align: none;
   }
+
+  /* Ancla del menú «Marketing»: punto de ajuste propio para que el salto llegue aquí y no a contacto */
+  #marketing {
+    scroll-snap-align: start;
+    scroll-margin-top: var(--header-height);
+  }
 }
 
 @media (min-width: 1025px) {
