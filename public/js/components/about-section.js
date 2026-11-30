@@ -49,7 +49,7 @@
   var STACK = [
     {
       title: "Desarrollo Web & MVP",
-      text: "Soluciones ágiles, estables y bien estructuradas. Desarrollo Web, Desarrollo en WordPress a medida (temas limpios, plugins funcionales, WooCommerce y landing pages de alta conversión) y arquitecturas modernas adaptadas a la escala real de tu proyecto."
+      text: "Soluciones ágiles, estables y bien estructuradas. Desarrollo Web, Desarrollo en WordPress a medida (temas limpios, plugins funcionales, WooCommerce y páginas de venta de alta conversión) y arquitecturas modernas adaptadas a la escala real de tu proyecto."
     },
     {
       title: "Operación & Crecimiento",
@@ -213,7 +213,7 @@
     commit.appendChild(buildTabs(COMMITMENTS, "commit", "Mis compromisos"));
 
     var stack = k.el("div", "block");
-    stack.appendChild(k.blockTitle("Cómo abordamos tu proyecto", "Stack adaptable"));
+    stack.appendChild(k.blockTitle("Cómo abordamos tu proyecto", "Tecnología a tu medida"));
     stack.appendChild(buildTabs(STACK, "stack", "Cómo abordamos tu proyecto"));
 
     var commitments = k.el("div", "about-commitments");

@@ -21,7 +21,7 @@ const DESARROLLO = [
     text: "Plataformas corporativas y tiendas online veloces, autoadministrables y estratégicas.",
     items: [
       "Desarrollo de temas y plugins 100% personalizados",
-      "E-commerce, pasarelas de pago, landing pages de alta conversión y webs corporativas",
+      "E-commerce, pasarelas de pago, páginas de venta de alta conversión y webs corporativas",
       "Diseño responsive, optimizado para SEO técnico y visibilidad local/geolocalizada"
     ]
   },
@@ -69,7 +69,7 @@ const DESARROLLO = [
     text: "Transforma tu idea en un producto funcional, listo para salir al mercado y validar con clientes reales.",
     items: [
       "Enfoque en funcionalidades clave para lanzar más rápido",
-      "Arquitectura técnica escalable y preparada para iterar según el feedback del usuario",
+      "Arquitectura técnica escalable y preparada para iterar según el opiniones del usuario",
       "Base sólida para postulaciones a fondos, atracción de inversión o validación comercial temprana"
     ]
   }
@@ -83,7 +83,7 @@ const MARKETING = [
     title: "Gestión de Canales, Contenido y Comunidad",
     text: "Presencia digital activa, profesional y alineada con los objetivos de tu marca.",
     items: [
-      "Gestión de redes y contenidos: Planificación de grillas, copywriting persuasivo y programación de publicaciones.",
+      "Gestión de redes y contenidos: Planificación de grillas, textos persuasivos y programación de publicaciones.",
       "Atención en redes: respuesta a comentarios, mensajes privados y moderación de comentarios.",
       "Soporte audiovisual & web: Diseño de piezas gráficas para campañas y actualización de contenidos en WordPress.",
       "Control de pauta publicitaria: Monitoreo diario de presupuestos y rendimiento en Meta Ads y Google Ads."
@@ -125,7 +125,7 @@ const MARKETING = [
       "Compras y logística: Búsqueda y cotización con proveedores, emisión de órdenes de compra y seguimientos de despachos.",
       "Administración y finanzas: Control de facturas, seguimiento de cobranzas o pagos pendientes y revisión de presupuestos.",
       "Mantenimiento de tiendas online: Carga y actualización de productos, fichas técnicas, precios y categorización en catálogo.",
-      "Reportes y automatización: Creación de dashboards e informes clave de gestión, junto con la automatización de correos transaccionales y de bienvenida."
+      "Reportes y automatización: Creación de paneles de control e informes clave de gestión, junto con la automatización de correos transaccionales y de bienvenida."
     ]
   }
 ];

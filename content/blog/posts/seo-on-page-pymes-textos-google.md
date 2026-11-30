@@ -46,7 +46,7 @@ A eso se le llama **intención de búsqueda**, y para un negocio hay tres que im
 <td>De contratación</td>
 <td data-label="Qué quiere la persona">Contratar o pedir una cotización.</td>
 <td data-label="Ejemplo">«desarrollo web para pymes en Chile»</td>
-<td data-label="Dónde responderla">Tu página de servicios o una landing page con un botón claro para contactarte.</td>
+<td data-label="Dónde responderla">Tu página de servicios o una página de venta con un botón claro para contactarte.</td>
 </tr>
 </tbody>
 </table>
@@ -60,7 +60,7 @@ Competir por «marketing» o «diseño web» contra grandes portales es difícil
 
 Para encontrarlas no necesitas herramientas pagadas: mira las sugerencias que aparecen al escribir en Google, la sección «Otras preguntas de los usuarios» y las consultas que ya te traen visitas en [Google Search Console](https://search.google.com/search-console/about).
 
-Si te interesa cómo llevar a esas personas desde la búsqueda hasta el contacto, en [landing page para pymes](/blog/landing-page-pymes-embudo-ventas/) te explico cómo armar una página que convierta.
+Si te interesa cómo llevar a esas personas desde la búsqueda hasta el contacto, en [página de venta para pymes](/blog/página de venta-page-pymes-embudo-ventas/) te explico cómo armar una página que convierta.
 
 ## 2. Ordenar los títulos de cada página
 

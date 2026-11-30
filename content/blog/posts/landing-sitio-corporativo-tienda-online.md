@@ -1,6 +1,6 @@
 ---
-title: "¿Landing page, sitio corporativo o tienda? Elige según tu etapa"
-description: "Cómo saber si tu empresa necesita una landing page, un sitio corporativo o una tienda online, según su etapa y su forma de vender."
+title: "¿Página de venta, sitio corporativo o tienda? Elige según tu etapa"
+description: "Cómo saber si tu empresa necesita una página de venta, un sitio corporativo o una tienda online, según su etapa y su forma de vender."
 date: 2026-11-06T23:59:34Z
 tags: desarrollo
 categoryName: Desarrollo WEB
@@ -10,9 +10,9 @@ Un error frecuente al digitalizar un negocio es elegir el formato equivocado. Ha
 
 Un formato no se elige por lo moderno que se ve, sino por la etapa en que está el negocio, cómo gana dinero y qué acción necesitas que haga el visitante.
 
-## 1. Landing page: una página para una sola acción
+## 1. Página de venta: una página para una sola acción
 
-Una landing page es una página única con un objetivo claro: que el visitante haga una acción concreta, como registrarse en un evento, pedir una cotización puntual, descargar un recurso o agendar una llamada.
+Una página de venta es una página única con un objetivo claro: que el visitante haga una acción concreta, como registrarse en un evento, pedir una cotización puntual, descargar un recurso o agendar una llamada.
 
 No tiene menú de navegación ni muchos enlaces que distraigan. Va directo: qué ofreces, por qué te conviene, qué dicen tus clientes y cómo dar el siguiente paso.
 
@@ -27,7 +27,7 @@ No tiene menú de navegación ni muchos enlaces que distraigan. Va directo: qué
 
 Un sitio corporativo tiene varias páginas organizadas, como Inicio, Nosotros, Servicios, Proyectos, Contacto y, si quieres, un blog. Su función es que tu empresa se vea confiable y que la persona encuentre las respuestas que necesita antes de contratarte.
 
-A diferencia de una landing page, un sitio corporativo ayuda a aparecer en Google con el tiempo, porque cada página puede responder una búsqueda distinta.
+A diferencia de una página de venta, un sitio corporativo ayuda a aparecer en Google con el tiempo, porque cada página puede responder una búsqueda distinta.
 
 **Conviene cuando:**
 - Vendes servicios en los que el cliente compara antes de decidir, como consultoras o agencias.
@@ -49,7 +49,7 @@ Una tienda online es mucho más que un catálogo con fotos. Maneja inventario, c
 
 ## Comparación rápida
 
-| Criterio | Landing page | Sitio corporativo | Tienda online |
+| Criterio | Página de venta | Sitio corporativo | Tienda online |
 |---|---|---|---|
 | Objetivo principal | Que se haga una acción concreta | Dar confianza y atraer contactos | Vender y cobrar en la web |
 | Navegación | Simple, sin distracciones | Ordenada, con varias páginas | Pensada para buscar y comprar |
@@ -58,16 +58,16 @@ Una tienda online es mucho más que un catálogo con fotos. Maneja inventario, c
 
 ## ¿En qué etapa está tu negocio?
 
-**Si estás probando una idea o un servicio nuevo,** una landing page te permite medir si hay interés antes de gastar más. Así capturas los primeros contactos y compruebas si la oferta funciona.
+**Si estás probando una idea o un servicio nuevo,** una página de venta te permite medir si hay interés antes de gastar más. Así capturas los primeros contactos y compruebas si la oferta funciona.
 
 **Si ya tienes clientes y quieres cerrar trabajos de mayor valor,** un sitio corporativo te ayuda a diferenciarte, a aparecer en búsquedas y a dar confianza a quien compara.
 
 **Si vendes productos con stock, tus clientes compran seguido y pierdes ventas por no cobrar en línea,** una tienda online puede ser el siguiente paso. Antes de hacerlo, revisa que tu logística esté resuelta.
 
-Para profundizar, en [landing page para pymes: qué es, cómo diseñarla y para qué sirve en tu embudo de ventas](/blog/landing-page-pymes-embudo-ventas/) explicamos cómo construirla, y en [página a medida o plantilla prefabricada](/blog/pagina-a-medida-vs-plantilla-prefabricada/) revisamos cuándo conviene cada tipo de desarrollo.
+Para profundizar, en [página de venta para pymes: qué es, cómo diseñarla y para qué sirve en tu embudo de ventas](/blog/página de venta-page-pymes-embudo-ventas/) explicamos cómo construirla, y en [página a medida o plantilla prefabricada](/blog/pagina-a-medida-vs-plantilla-prefabricada/) revisamos cuándo conviene cada tipo de desarrollo.
 
 ## En resumen
 
-No existe un formato mejor para todos. La landing page sirve para una acción puntual, el sitio corporativo para dar confianza y ser encontrado, y la tienda online para vender con cobro automático. Elige el que calza con tu etapa actual. Después puedes crecer: muchas empresas parten con una landing y luego suman un sitio completo.
+No existe un formato mejor para todos. La página de venta sirve para una acción puntual, el sitio corporativo para dar confianza y ser encontrado, y la tienda online para vender con cobro automático. Elige el que calza con tu etapa actual. Después puedes crecer: muchas empresas parten con una página de venta y luego suman un sitio completo.
 
 {% blogCta "¿Qué formato necesita tu negocio hoy?", "Revisamos tu etapa, tu forma de vender y lo que necesitas que haga el visitante, y te recomiendo el formato que conviene empezar.", "Conoce cómo trabajo", "/como-trabajo/" %}
