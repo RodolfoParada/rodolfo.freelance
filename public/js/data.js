@@ -68,7 +68,7 @@ const DESARROLLO = [
     title: "Desarrollo de MVP (Producto Mínimo Viable)",
     text: "Transforma tu idea en un producto funcional, listo para salir al mercado y validar con clientes reales.",
     items: [
-      "Enfoque en funcionalidades clave para acelerar el tiempo de lanzamiento (Time-to-Market)",
+      "Enfoque en funcionalidades clave para lanzar más rápido",
       "Arquitectura técnica escalable y preparada para iterar según el feedback del usuario",
       "Base sólida para postulaciones a fondos, atracción de inversión o validación comercial temprana"
     ]
@@ -84,7 +84,7 @@ const MARKETING = [
     text: "Presencia digital activa, profesional y alineada con los objetivos de tu marca.",
     items: [
       "Gestión de redes y contenidos: Planificación de grillas, copywriting persuasivo y programación de publicaciones.",
-      "Community Management: Atención y respuesta a comentarios, mensajes directos y moderación de comunidades.",
+      "Atención en redes: respuesta a comentarios, mensajes privados y moderación de comentarios.",
       "Soporte audiovisual & web: Diseño de piezas gráficas para campañas y actualización de contenidos en WordPress.",
       "Control de pauta publicitaria: Monitoreo diario de presupuestos y rendimiento en Meta Ads y Google Ads."
     ]
@@ -96,7 +96,7 @@ const MARKETING = [
     title: "Prospección Activa y Agendamiento Calificado",
     text: "Generación de oportunidades comerciales y agendamiento de reuniones para tu equipo.",
     items: [
-      "Prospección activa: Identificación y primer contacto con potenciales clientes (llamas y correos en frío).",
+      "Prospección activa: Identificación y primer contacto con potenciales clientes (llamadas y correos en frío).",
       "Agendamiento: Coordinación y gestión de reuniones en el calendario comercial.",
       "Cotizaciones y seguimiento: Confección de propuestas formales y acompañamiento continua hasta el cierre.",
       "Gestión de CRM e Inteligencia Comercial: Registro diario en plataformas como HubSpot y monitoreo continuo de precios y competencia."
@@ -109,7 +109,7 @@ const MARKETING = [
     title: "Experiencia de Usuario, Posventa y Fidelización",
     text: "Respuestas ágiles y trato cercano para retener clientes y aumentar recompras.",
     items: [
-      "Onboarding estructurado: Bienvenida a nuevos clientes y levantamiento de documentación requerida.",
+      "Bienvenida ordenada: primeros pasos con cada nuevo cliente y revisión de los documentos que necesitamos.",
       "Atención multicanal: Gestión y seguimiento continuo por WhatsApp, correo, llamadas y canales digitales.",
       "Resolución de incidencias: Canalización oportuna de consultas o reclamos hacia los equipos correspondientes.",
       "Fidelización y retención: Contacto proactivo para seguimiento postventa y cuidado integral de la cartera."

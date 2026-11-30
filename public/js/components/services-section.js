@@ -27,6 +27,7 @@
     devBlock.appendChild(k.carousel(devGrid));
 
     var mktBlock = k.el("div", "block");
+    mktBlock.id = "marketing";
     mktBlock.appendChild(
       k.sectionHeader(
         "Estrategia",

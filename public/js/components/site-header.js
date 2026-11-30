@@ -12,18 +12,22 @@
         ? "/index.html"
         : "";
 
+  /* Al abrir el archivo directamente (file://) las rutas que empiezan con "/" no existen: el logo usa una ruta relativa. */
+  var assetBase = typeof window !== "undefined" && window.location.protocol === "file:" ? "" : "/";
+
   var isBlog = typeof window !== "undefined" && window.location.pathname.indexOf("/blog/") !== -1;
   var isCometrabajo = typeof window !== "undefined" && window.location.pathname.indexOf("/como-trabajo/") !== -1;
 
   var TEMPLATE = `
     <header class="site-header">
       <nav class="navbar" aria-label="Navegación principal">
-        <a class="navbar__brand" href="${base}#inicio"><img class="navbar__logo navbar__logo--light" src="/assets/img/logo-rodolfo-freelance.svg" alt="Rodolfo-Freelance" width="716" height="144"><img class="navbar__logo navbar__logo--dark" src="/assets/img/logo-rodolfo-freelance-negativo.svg" alt="Rodolfo-Freelance" width="716" height="144"></a>
+        <a class="navbar__brand" href="${base}#inicio"><img class="navbar__logo navbar__logo--light" src="${assetBase}assets/img/logo-rodolfo-freelance.svg" alt="Rodolfo-Freelance" width="716" height="144"><img class="navbar__logo navbar__logo--dark" src="${assetBase}assets/img/logo-rodolfo-freelance-negativo.svg" alt="Rodolfo-Freelance" width="716" height="144"></a>
 
         <ul class="navbar__menu" id="menu">
           <li><a class="navbar__link${isBlog || isCometrabajo ? "" : " is-active"}" href="${base}#inicio">Inicio</a></li>
           <li><a class="navbar__link" href="${base}#acerca">Acerca de mí</a></li>
           <li><a class="navbar__link" href="${base}#desarrollo">Servicios</a></li>
+          <li><a class="navbar__link" href="${base}#marketing">Marketing</a></li>
           <li><a class="navbar__link${isBlog ? " is-active" : ""}" href="/blog/">Blog</a></li>
           <li><a class="navbar__link navbar__link--cta" href="${base}#contacto">Contáctame</a></li>
         </ul>
