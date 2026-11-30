@@ -49,7 +49,7 @@ No conviene partir con todas las plataformas. Escoge una, prueba con un presupue
 
 Cada red muestra métricas distintas, pero lo importante es comparar el costo por contacto o por venta, no solo los clics o las visitas. Para eso, antes de invertir, define qué cuenta como resultado y que esté medido en tu web. En [medir eventos clave y no solo visitas](/blog/medir-eventos-clave-no-solo-visitas/) explicamos cómo hacerlo.
 
-Si además buscas que la gente que llega a tu web te escriba, en [landing page para pymes: qué es, cómo diseñarla y para qué sirve en tu embudo de ventas](/blog/landing-page-pymes-embudo-ventas/) revisamos cómo preparar la página de destino.
+Si además buscas que la gente que llega a tu web te escriba, en [página de venta para pymes: qué es, cómo diseñarla y para qué sirve en tu embudo de ventas](/blog/página de venta-page-pymes-embudo-ventas/) revisamos cómo preparar la página de destino.
 
 ## En resumen
 

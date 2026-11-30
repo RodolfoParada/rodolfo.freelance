@@ -34,6 +34,7 @@
               <li><a href="${base}#inicio">Inicio</a></li>
               <li><a href="${base}#acerca">Acerca de mí</a></li>
               <li><a href="${base}#desarrollo">Servicios</a></li>
+              <li><a href="${base}#marketing">Marketing</a></li>
               <li><a href="/blog/">Blog</a></li>
               <li><a href="${base}#contacto">Contáctame</a></li>
             </ul>

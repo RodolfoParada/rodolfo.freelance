@@ -10,7 +10,7 @@ Cerrar una venta es un gran momento para cualquier pyme. Después de días o sem
 
 Pero justo ahí aparece uno de los momentos más delicados del negocio: el silencio. Es común que quien vendió celebre y pase a buscar la siguiente oportunidad, mientras el cliente se queda pensando: «¿Y ahora qué? ¿Quién me va a atender? ¿Cuándo empiezan?».
 
-Ese silencio genera ansiedad y dudas sobre si tomó la decisión correcta. Para evitarlo existe el **proceso de bienvenida**, que en inglés se conoce como *onboarding*: una serie de pasos simples para recibir, guiar y acompañar al cliente desde el primer día.
+Ese silencio genera ansiedad y dudas sobre si tomó la decisión correcta. Para evitarlo existe el **proceso de bienvenida**, que es una serie de pasos simples para recibir, guiar y acompañar al cliente desde el primer día.
 
 ## La primera semana de tu cliente
 

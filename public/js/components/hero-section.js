@@ -25,7 +25,7 @@
     {
       badge: "Pilar 1",
       title: "Presencia & Conversión",
-      subtitle: "Webs y landing pages que explican, generan confianza y convierten visitas en oportunidades",
+      subtitle: "Webs y páginas de venta que explican, generan confianza y convierten visitas en oportunidades",
       variant: "primary",
       items: [
         {
@@ -33,7 +33,7 @@
           text: "Tiendas online y sitios corporativos rápidos, seguros y fáciles de mantener."
         },
         {
-          title: "Landing Pages & Rediseño",
+          title: "Páginas de venta y rediseño",
           text: "Estructuras visuales pensadas para convertir visitas en consultas comerciales."
         },
         {

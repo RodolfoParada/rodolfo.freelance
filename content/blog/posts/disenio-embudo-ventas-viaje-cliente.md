@@ -32,7 +32,7 @@ Para medir, mira cuántos se suscriben, cuánto tiempo pasan en las páginas de 
 
 **Abajo del embudo: decidir.** En esta etapa la persona ya decidió que necesita ayuda y solo busca confianza para dar el paso. Quiere saber cómo trabajas, en cuánto tiempo responden, cómo se emiten los pagos y los documentos, y qué tan fácil es hablar contigo.
 
-Lo que suele ayudar es una landing page clara, un formulario corto, testimonios verificables y una reunión diagnóstica por Google Meet para revisar el caso antes de firmar un presupuesto. Sobre todo, responde rápido: en pocos días hábiles, como indica el formulario, y no en semanas.
+Lo que suele ayudar es una página de venta clara, un formulario corto, testimonios verificables y una reunión diagnóstica por Google Meet para revisar el caso antes de firmar un presupuesto. Sobre todo, responde rápido: en pocos días hábiles, como indica el formulario, y no en semanas.
 
 Aquí conviene medir las conversiones del formulario, el costo por contacto útil y qué porcentaje de propuestas se aceptan.
 
@@ -52,7 +52,7 @@ Ese es el recorrido completo. Cada paso necesita algo distinto, y por eso convie
 - **Medir solo el final.** Saber cuántos compraron, pero no dónde se quedaron los demás. Con eventos en Google Analytics 4 y Google Tag Manager puedes ver si la gente se cae al leer, al revisar los servicios o al completar el formulario.
 - **Responder tarde.** Una persona que pide una cotización se enfría rápido si nadie le responde en los primeros días. La rapidez en el primer contacto también es parte del embudo.
 
-En la etapa de decisión, una buena [landing page para tu pyme](/blog/landing-page-pymes-embudo-ventas/) hace gran parte del trabajo. Y para saber en qué etapa se pierden tus clientes, conviene [medir eventos clave y no solo visitas](/blog/medir-eventos-clave-no-solo-visitas/).
+En la etapa de decisión, una buena [página de venta para tu pyme](/blog/página de venta-page-pymes-embudo-ventas/) hace gran parte del trabajo. Y para saber en qué etapa se pierden tus clientes, conviene [medir eventos clave y no solo visitas](/blog/medir-eventos-clave-no-solo-visitas/).
 
 ## En resumen
 

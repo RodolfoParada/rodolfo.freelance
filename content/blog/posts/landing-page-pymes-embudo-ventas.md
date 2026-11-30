@@ -1,6 +1,6 @@
 ---
-title: "Landing page para pymes: qué es, cómo diseñarla y para qué sirve en tu embudo de ventas"
-description: "Qué es una landing page, qué debe responder en los primeros segundos y cómo conectarla con tus campañas y tu proceso de ventas."
+title: "Página de venta para pymes: qué es, cómo diseñarla y para qué sirve en tu embudo de ventas"
+description: "Qué es una página de venta, qué debe responder en los primeros segundos y cómo conectarla con tus campañas y tu proceso de ventas."
 date: 2026-10-21
 tags: wordpress
 categoryName: WordPress
@@ -10,11 +10,11 @@ Si tu pyme invierte en conseguir clientes por internet, con anuncios en Meta o G
 
 La portada de un sitio está pensada para explorar. Tiene menú, enlaces al blog, a redes sociales y a la sección "quiénes somos". Cuando alguien llega buscando la solución a un problema urgente y se encuentra con diez caminos distintos, lo habitual es cerrar la pestaña sin hacer nada.
 
-Ahí es donde entra la landing page. Es una página de respuesta directa, con un solo objetivo y un solo público. Te explico cómo armarla y cómo conectarla con el resto de tu proceso comercial.
+Ahí es donde entra la página de venta. Es una página de respuesta directa, con un solo objetivo y un solo público. Te explico cómo armarla y cómo conectarla con el resto de tu proceso comercial.
 
-## Qué es una landing page y qué problemas resuelve
+## Qué es una página de venta y qué problemas resuelve
 
-Una landing page es una página independiente, creada para recibir visitas de una campaña o de un enlace específico. No tiene menú completo ni enlaces secundarios, para que la persona tenga un camino claro: hacer lo que le propones o irse.
+Una página de venta es una página independiente, creada para recibir visitas de una campaña o de un enlace específico. No tiene menú completo ni enlaces secundarios, para que la persona tenga un camino claro: hacer lo que le propones o irse.
 
 En una pyme, sirve sobre todo para tres cosas:
 
@@ -50,7 +50,7 @@ Algunas recomendaciones prácticas:
 
 ## Cómo se conecta con el embudo de ventas
 
-La landing page no funciona sola. Es el puente entre alguien que te descubre y la conversación comercial.
+La página de venta no funciona sola. Es el puente entre alguien que te descubre y la conversación comercial.
 
 En la práctica, el proceso suele verse así:
 
@@ -61,20 +61,20 @@ En la práctica, el proceso suele verse así:
 
 ## Ventajas y límites
 
-Una buena landing page suele convertir más que la portada de un sitio, porque no tiene distracciones y el mensaje es más preciso. También permite crear páginas distintas para servicios diferentes sin tocar la web principal, y mide con más claridad qué oferta funciona.
+Una buena página de venta suele convertir más que la portada de un sitio, porque no tiene distracciones y el mensaje es más preciso. También permite crear páginas distintas para servicios diferentes sin tocar la web principal, y mide con más claridad qué oferta funciona.
 
 Pero tiene límites que conviene tener claros:
 
 - **No atrae visitas por sí sola.** Necesita campañas, redes activas o alianzas que traigan gente.
 - **Aporta poco al posicionamiento general.** Como tiene pocos enlaces internos y está muy enfocada en una oferta, no reemplaza a un sitio completo con contenido.
-- **Hay que mantenerla.** Si cambian tus precios o tus servicios, todas las landing pages activas deben actualizarse para que no den información contradictoria.
+- **Hay que mantenerla.** Si cambian tus precios o tus servicios, todas las página de venta pages activas deben actualizarse para que no den información contradictoria.
 
-Para ubicar tu landing dentro del recorrido completo de tu cliente, revisa [cómo diseñar tu embudo de ventas](/blog/disenio-embudo-ventas-viaje-cliente/). Y para ver qué hacen realmente las visitas en ella, te sirven los [mapas de calor](/blog/mapas-de-calor-donde-hacen-clic-tus-clientes/).
+Para ubicar tu página de venta dentro del recorrido completo de tu cliente, revisa [cómo diseñar tu embudo de ventas](/blog/disenio-embudo-ventas-viaje-cliente/). Y para ver qué hacen realmente las visitas en ella, te sirven los [mapas de calor](/blog/mapas-de-calor-donde-hacen-clic-tus-clientes/).
 
 ## En resumen
 
-Para una pyme, la landing page es una herramienta de venta, no un folleto digital. Si vas a lanzar una campaña o a promocionar un servicio concreto, una página clara, rápida y conectada a un proceso de seguimiento es la forma más directa de convertir visitas en conversaciones.
+Para una pyme, la página de venta es una herramienta de venta, no un folleto digital. Si vas a lanzar una campaña o a promocionar un servicio concreto, una página clara, rápida y conectada a un proceso de seguimiento es la forma más directa de convertir visitas en conversaciones.
 
-Si quieres que revisemos cómo trabajo y qué incluiría una landing para tu negocio, puedes ver [cómo trabajo y qué incluye cada etapa](/como-trabajo/).
+Si quieres que revisemos cómo trabajo y qué incluiría una página de venta para tu negocio, puedes ver [cómo trabajo y qué incluye cada etapa](/como-trabajo/).
 
-{% blogCta "¿Tienes una campaña y no sabes dónde llevar a la gente?", "Te ayudo a diseñar una landing clara, rápida y conectada con tu seguimiento de ventas.", "Conoce cómo trabajo", "/como-trabajo/" %}
+{% blogCta "¿Tienes una campaña y no sabes dónde llevar a la gente?", "Te ayudo a diseñar una página de venta clara, rápida y conectada con tu seguimiento de ventas.", "Conoce cómo trabajo", "/como-trabajo/" %}
