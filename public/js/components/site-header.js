@@ -26,8 +26,7 @@
         <ul class="navbar__menu" id="menu">
           <li><a class="navbar__link${isBlog || isCometrabajo ? "" : " is-active"}" href="${base}#inicio">Inicio</a></li>
           <li><a class="navbar__link" href="${base}#acerca">Acerca de mí</a></li>
-          <li><a class="navbar__link" href="${base}#desarrollo">Servicios</a></li>
-          <li><a class="navbar__link" href="${base}#marketing">Marketing</a></li>
+          <li class="navbar__item navbar__item--has-sub"><button class="navbar__sub-trigger" type="button" aria-expanded="false" aria-controls="servicios-sub">Servicios</button><ul class="navbar__sub" id="servicios-sub"><li><a class="navbar__sub-link" href="${base}#desarrollo">Desarrollo</a></li><li><a class="navbar__sub-link" href="${base}#marketing">Marketing</a></li></ul></li>
           <li><a class="navbar__link${isBlog ? " is-active" : ""}" href="/blog/">Blog</a></li>
           <li><a class="navbar__link navbar__link--cta" href="${base}#contacto">Contáctame</a></li>
         </ul>
@@ -55,5 +54,24 @@
 
   window.RFKIT.define("site-header", function (host) {
     host.replaceChildren(window.RFKIT.fragment(TEMPLATE));
+    /* «Servicios» solo despliega sus opciones: no navega. */
+    host.addEventListener("click", function (event) {
+      var trigger = event.target.closest ? event.target.closest(".navbar__sub-trigger") : null;
+      var subLink = event.target.closest ? event.target.closest(".navbar__sub-link") : null;
+      if (subLink) {
+        var parent = subLink.closest(".navbar__item--has-sub");
+        if (parent) {
+          parent.classList.remove("is-open");
+          var t = parent.querySelector(".navbar__sub-trigger");
+          if (t) t.setAttribute("aria-expanded", "false");
+        }
+        return;
+      }
+      if (!trigger) return;
+      var item = trigger.parentElement;
+      var open = !item.classList.contains("is-open");
+      item.classList.toggle("is-open", open);
+      trigger.setAttribute("aria-expanded", String(open));
+    });
   });
 })();
