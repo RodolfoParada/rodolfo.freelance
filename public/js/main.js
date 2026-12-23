@@ -650,6 +650,8 @@
   function setupSuccessModal() {
     const modal = document.getElementById("contact-success-modal");
     const messageNode = document.getElementById("contact-modal-message");
+    const countdownNode = document.getElementById("contact-modal-countdown");
+    const noteNode = document.getElementById("contact-modal-note");
     const closeBtn = document.getElementById("contact-modal-close");
 
     function closeModal() {
@@ -658,11 +660,21 @@
       modal.setAttribute("aria-hidden", "true");
     }
 
-    function openModal(text) {
+    /** Línea de cuenta regresiva (solo en el aviso de límite de envíos). */
+    function setCountdown(text) {
+      if (!countdownNode) return;
+      countdownNode.textContent = text || "";
+      countdownNode.hidden = !text;
+    }
+
+    function openModal(text, countdown, isError) {
       if (!modal) return;
       if (messageNode && text) {
         messageNode.textContent = text;
       }
+      modal.classList.toggle("contact-modal--error", Boolean(isError));
+      setCountdown(countdown);
+      if (noteNode) noteNode.hidden = Boolean(countdown) || Boolean(isError);
       modal.hidden = false;
       modal.setAttribute("aria-hidden", "false");
       if (closeBtn) closeBtn.focus();
@@ -679,7 +691,7 @@
       });
     }
 
-    return { openModal, closeModal };
+    return { openModal, closeModal, setCountdown };
   }
 
   const MAX_ATTACHMENTS = 3;
@@ -889,7 +901,39 @@
     const feedback = document.getElementById("form-feedback");
     const submit = document.getElementById("form-submit");
     if (!form || !feedback || !submit) return;
-    const { openModal } = setupSuccessModal();
+    const { openModal, setCountdown } = setupSuccessModal();
+    let cooldownTimer = null;
+    let cooldownActive = false;
+
+    function formatCountdown(totalSeconds) {
+      const minutes = Math.floor(totalSeconds / 60);
+      const seconds = totalSeconds % 60;
+      return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+    }
+
+    /** Bloquea el envío y muestra la cuenta regresiva hasta que el servidor vuelva a aceptar mensajes. */
+    function startCooldown(seconds, message) {
+      if (cooldownTimer) clearInterval(cooldownTimer);
+      let remaining = Math.max(1, Math.ceil(seconds));
+      cooldownActive = true;
+      submit.disabled = true;
+      openModal(message, `Podrás volver a intentarlo en ${formatCountdown(remaining)}`);
+      submit.textContent = `Espera ${formatCountdown(remaining)}`;
+      cooldownTimer = setInterval(() => {
+        remaining -= 1;
+        if (remaining <= 0) {
+          clearInterval(cooldownTimer);
+          cooldownTimer = null;
+          cooldownActive = false;
+          submit.disabled = false;
+          submit.textContent = "Enviar mensaje →";
+          setCountdown("Ya puedes volver a enviar el formulario.");
+          return;
+        }
+        setCountdown(`Podrás volver a intentarlo en ${formatCountdown(remaining)}`);
+        submit.textContent = `Espera ${formatCountdown(remaining)}`;
+      }, 1000);
+    }
     const counter = document.getElementById("message-counter");
     const nameInput = form.elements.name;
     const messageInput = form.elements.message;
@@ -1018,26 +1062,36 @@
           attachmentManager.clearAttachments();
           csrfToken = "";
           await loadCsrfToken();
+        } else if (response.status === 429) {
+          startCooldown(
+            Number(data.retryAfter) || 900,
+            data.message || "Has enviado demasiados mensajes. Espera unos minutos e inténtalo de nuevo."
+          );
         } else {
           const firstFieldError =
             Array.isArray(data.errors) && data.errors[0] && data.errors[0].message;
-          setFeedback(
-            feedback,
-            firstFieldError ||
-              data.message ||
-              "No se pudo enviar el mensaje. Inténtalo más tarde.",
-            "is-error"
-          );
+          if (firstFieldError) {
+            setFeedback(feedback, firstFieldError, "is-error");
+          } else {
+            // Fallos del servidor (p. ej. envío de correo) se muestran en el modal.
+            openModal(
+              data.message || "No se pudo enviar el mensaje. Inténtalo más tarde.",
+              "",
+              true
+            );
+          }
           if (response.status === 403) {
             csrfToken = "";
             await loadCsrfToken();
           }
         }
       } catch (error) {
-        setFeedback(feedback, "Error de conexión. Revisa tu red e inténtalo de nuevo.", "is-error");
+        openModal("Error de conexión. Revisa tu red e inténtalo de nuevo.", "", true);
       } finally {
-        submit.disabled = false;
-        submit.textContent = "Enviar mensaje →";
+        if (!cooldownActive) {
+          submit.disabled = false;
+          submit.textContent = "Enviar mensaje →";
+        }
       }
     });
   }
