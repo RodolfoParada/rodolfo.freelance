@@ -2719,6 +2719,22 @@ cta-banner {
   display: none;
 }
 
+.contact-modal--error .contact-modal__icon {
+  color: var(--color-danger);
+}
+
+.contact-modal__countdown {
+  margin: var(--space-sm) 0 0;
+  font-size: var(--font-size-lg, 1.125rem);
+  font-weight: 700;
+  color: var(--color-text-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.contact-modal__countdown[hidden] {
+  display: none;
+}
+
 .contact-modal__backdrop {
   position: absolute;
   inset: 0;

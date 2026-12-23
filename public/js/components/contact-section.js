@@ -239,7 +239,8 @@
         <p class="contact-modal__text" id="contact-modal-message">
           ¡Mensaje Enviado!
         </p>
-        <p class="contact-modal__note">Nos pondremos en contacto dentro de los próximos 3 días hábiles.</p>
+        <p class="contact-modal__countdown" id="contact-modal-countdown" hidden></p>
+        <p class="contact-modal__note" id="contact-modal-note">Nos pondremos en contacto dentro de los próximos 3 días hábiles.</p>
         <button type="button" class="btn btn--primary contact-modal__button" data-modal-close>Cerrar</button>
       </div>
     </div>
