@@ -2301,16 +2301,16 @@ cta-banner {
   opacity: 0.75;
 }
 
-#name {
-  text-transform: uppercase;
-}
-
 #name::placeholder {
   text-transform: none;
 }
 
 #email {
   text-transform: lowercase;
+}
+
+#email::placeholder {
+  text-transform: none;
 }
 
 .form__field input:not([type="checkbox"]):not([type="file"]):focus,
@@ -2651,6 +2651,7 @@ cta-banner {
 .form__error {
   display: block;
   margin-top: var(--space-xs);
+  text-align: right;
   font-size: var(--font-size-xs);
   font-weight: 600;
   letter-spacing: 0.04em;

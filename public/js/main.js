@@ -295,6 +295,9 @@
       }
     }
 
+    // Los teléfonos chilenos de 8 dígitos no empiezan con 1 ni 2: se descartan (también al pegar).
+    digits = digits.replace(/^[12]+/, "");
+
     return digits.slice(0, 8);
   }
 
@@ -418,15 +421,23 @@
 
   const NAME_CHAR_RE = /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]$/;
 
+  /* Primera letra de cada palabra en mayúscula y el resto en minúscula (con tildes en español). */
+  function toTitleCaseName(value) {
+    return value
+      .toLocaleLowerCase("es-CL")
+      .replace(/(^|\s)(\S)/g, (_, space, letter) => space + letter.toLocaleUpperCase("es-CL"));
+  }
+
   function setupNameInput(nameInput) {
     if (!nameInput) return;
 
-    const toUpperPreservingCursor = () => {
+    /* Cada palabra empieza con mayúscula y el resto va en minúscula: «juan PÉREZ» → «Juan Pérez». */
+    const toTitleCasePreservingCursor = () => {
       const start = nameInput.selectionStart;
       const end = nameInput.selectionEnd;
-      const upper = nameInput.value.toUpperCase().slice(0, 30);
-      if (nameInput.value !== upper) {
-        nameInput.value = upper;
+      const titled = toTitleCaseName(nameInput.value).slice(0, 30);
+      if (nameInput.value !== titled) {
+        nameInput.value = titled;
         if (typeof start === "number" && typeof end === "number") {
           nameInput.setSelectionRange(start, end);
         }
@@ -447,10 +458,10 @@
           nameInput.setSelectionRange(cursor - 1, cursor - 1);
         }
       }
-      toUpperPreservingCursor();
+      toTitleCasePreservingCursor();
     });
     nameInput.addEventListener("blur", () => {
-      nameInput.value = nameInput.value.trim().toUpperCase().slice(0, 30);
+      nameInput.value = toTitleCaseName(nameInput.value.trim()).slice(0, 30);
     });
   }
 
@@ -465,7 +476,7 @@
     },
     phone: (_value, input) => {
       const digits = getRawPhoneDigits(input);
-      if (!digits) return "";
+      if (!digits) return "Ingresa tu número de teléfono.";
       if (digits.length !== 8) {
         return "Ingresa los 8 dígitos de tu teléfono.";
       }
@@ -495,6 +506,9 @@
         : "Debes aceptar la Política de Privacidad."
   };
 
+  /* Los mensajes de error solo aparecen después de que el usuario pulsa «Enviar». */
+  let fieldErrorsVisible = false;
+
   function validateField(input) {
     const validator = VALIDATORS[input.name];
     if (!validator) return true;
@@ -503,9 +517,10 @@
     const message = validator(value, input);
     const field = input.closest(".form__field");
     const errorBox = field ? field.querySelector(".form__error") : null;
+    const shownMessage = fieldErrorsVisible ? message : "";
 
-    if (field) field.classList.toggle("is-invalid", Boolean(message));
-    if (errorBox) errorBox.textContent = message;
+    if (field) field.classList.toggle("is-invalid", Boolean(shownMessage));
+    if (errorBox) errorBox.textContent = shownMessage;
 
     return message === "";
   }
@@ -556,6 +571,13 @@
       const currentDigits = getRawPhoneDigits(phoneInput);
       const selectionLength =
         (phoneInput.selectionEnd || 0) - (phoneInput.selectionStart || 0);
+
+      // Un 1 o un 2 no puede quedar como primer dígito (teléfonos chilenos de 8 dígitos).
+      const digitsBeforeCaret = (phoneInput.value.slice(0, phoneInput.selectionStart || 0).match(/\d/g) || []).length;
+      if ((event.key === "1" || event.key === "2") && digitsBeforeCaret === 0) {
+        event.preventDefault();
+        return;
+      }
 
       if (currentDigits.length >= 8 && selectionLength === 0) {
         event.preventDefault();
@@ -1008,11 +1030,12 @@
       event.preventDefault();
 
       if (nameInput) {
-        nameInput.value = nameInput.value.trim().toUpperCase().slice(0, 30);
+        nameInput.value = toTitleCaseName(nameInput.value.trim()).slice(0, 30);
       }
       if (emailInput) {
         emailInput.value = sanitizeEmail(emailInput.value);
       }
+      fieldErrorsVisible = true;
       if (!validateForm(form)) {
         setFeedback(feedback, "", null);
         return;
@@ -1020,7 +1043,7 @@
       const rawPhoneDigits = getRawPhoneDigits(phoneInput);
       const fullPhone = rawPhoneDigits ? `+56 9 ${rawPhoneDigits}` : "";
       const payload = {
-        name: form.elements.name.value.trim().toUpperCase(),
+        name: toTitleCaseName(form.elements.name.value.trim()),
         phone: fullPhone,
         email: sanitizeEmail(form.elements.email.value),
         subject: form.elements.subject.value.trim(),
@@ -1052,6 +1075,7 @@
           setFeedback(feedback, "", null);
           openModal("¡Mensaje Enviado!");
           form.reset();
+          fieldErrorsVisible = false;
           try {
             sessionStorage.removeItem(DRAFT_KEY);
           } catch (_err) {

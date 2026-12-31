@@ -139,9 +139,11 @@ const validators = [
       return true;
     }),
   body("phone")
-    .optional({ checkFalsy: true })
     .trim()
     .custom((value) => {
+      if (!value) {
+        throw new Error("Ingresa tu número de teléfono.");
+      }
       const digits = extractLocalPhoneDigits(value);
       if (digits.length !== 8) {
         throw new Error("El teléfono debe tener 8 dígitos.");
