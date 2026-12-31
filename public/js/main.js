@@ -1192,6 +1192,54 @@
       });
     });
   }
+  /* ------------------------------------------- Formulario en modal */
+  // Botones con [data-reveal-form="id"] abren el modal #id con el formulario de contacto.
+  function setupFormReveal() {
+    const triggers = Array.from(document.querySelectorAll("[data-reveal-form]"));
+    if (triggers.length === 0) return;
+
+    let activeModal = null;
+    let lastTrigger = null;
+
+    function closeFormModal() {
+      if (!activeModal) return;
+      activeModal.hidden = true;
+      activeModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+      activeModal = null;
+      lastTrigger = null;
+    }
+
+    function openFormModal(modalId, trigger) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      activeModal = modal;
+      lastTrigger = trigger;
+      modal.hidden = false;
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      const field = modal.querySelector("input, select, textarea");
+      if (field) field.focus({ preventScroll: true });
+    }
+
+    triggers.forEach((btn) => {
+      btn.addEventListener("click", () =>
+        openFormModal(btn.getAttribute("data-reveal-form"), btn)
+      );
+    });
+
+    document.querySelectorAll("[data-form-modal]").forEach((modal) => {
+      modal.querySelectorAll("[data-modal-close]").forEach((node) => {
+        node.addEventListener("click", closeFormModal);
+      });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && activeModal) closeFormModal();
+    });
+  }
+
   /* ------------------------------------------------------------------ Init */
     function init() {
     setupNetlifyBadgeRemoval();
@@ -1201,6 +1249,7 @@
     setupMenu();
     setupScrollSpy();
     setupForm();
+    setupFormReveal();
     setupReveal();
     setupLegalAccordion();
     setYear();
