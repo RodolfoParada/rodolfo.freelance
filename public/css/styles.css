@@ -5043,7 +5043,7 @@ netlify-drawer,
 }
 
 /* ==========================================================================
-   Página «Páginas web» (content/propuestas/index.njk)
+   Página «Páginas web» (content/tu-web/index.njk)
    ========================================================================== */
 
 .pw-grid {
@@ -5131,7 +5131,7 @@ netlify-drawer,
   }
 }
 
-/* Formulario de cotización en modal (content/propuestas/index.njk) */
+/* Formulario de cotización en modal (content/tu-web/index.njk) */
 .contact-modal--form {
   padding: var(--space-md);
 }
@@ -5150,7 +5150,7 @@ netlify-drawer,
   color: var(--color-text);
 }
 
-/* Botón flotante de WhatsApp de la landing /propuestas (content/propuestas/index.njk) */
+/* Botón flotante de WhatsApp de la landing /tu-web (content/tu-web/index.njk) */
 .pw-whatsapp {
   position: fixed;
   right: var(--space-md);

@@ -10,6 +10,7 @@
   {%- set pageUrl = site.url + page.url %}
   <title>{{ pageTitle }}</title>
   {% if description %}<meta name="description" content="{{ description }}">{% endif %}
+  {%- if noindex %}<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">{% endif %}
   <link rel="canonical" href="{{ pageUrl }}">
   <meta property="og:type" content="{{ ogType or 'website' }}">
   <meta property="og:site_name" content="{{ site.name }}">
