@@ -5040,3 +5040,149 @@ netlify-drawer,
     padding: var(--space-xs) var(--space-md);
   }
 }
+
+/* ==========================================================================
+   Página «Páginas web» (content/propuestas/index.njk)
+   ========================================================================== */
+
+.pw-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pw-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  transition: border-color var(--transition);
+}
+
+.pw-card:hover {
+  border-color: var(--color-primary);
+}
+
+.pw-card__icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.pw-card__tag {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-brand-tint);
+  color: var(--color-text-accent);
+  font-size: var(--font-size-xs, 0.75rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pw-card__title {
+  margin: 0;
+  font-size: var(--font-size-lg, 1.125rem);
+  color: var(--color-text);
+}
+
+.pw-card__text {
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.pw-card__link {
+  margin-top: auto;
+  color: var(--color-text-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pw-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+@media (max-width: 1024px) {
+  .pw-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .pw-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pw-card {
+    transition: none;
+  }
+}
+
+/* Formulario de cotización en modal (content/propuestas/index.njk) */
+.contact-modal--form {
+  padding: var(--space-md);
+}
+
+.contact-modal__dialog--form {
+  width: min(100%, 42rem);
+  max-height: calc(100vh - 2 * var(--space-md));
+  overflow-y: auto;
+  align-items: stretch;
+  text-align: left;
+}
+
+.contact-modal__title {
+  margin: var(--space-xs, 0.25rem) 0 var(--space-md);
+  font-size: var(--font-size-xl, 1.5rem);
+  color: var(--color-text);
+}
+
+/* Botón flotante de WhatsApp de la landing /propuestas (content/propuestas/index.njk) */
+.pw-whatsapp {
+  position: fixed;
+  right: var(--space-md);
+  bottom: var(--space-md);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 0.25);
+  transition: transform var(--transition);
+}
+
+.pw-whatsapp:hover,
+.pw-whatsapp:focus-visible {
+  transform: scale(1.08);
+}
+
+.pw-whatsapp__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .pw-whatsapp {
+    transition: none;
+  }
+}
