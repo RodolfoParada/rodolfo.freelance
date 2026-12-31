@@ -298,6 +298,7 @@ Para que cambiar de pestaña sea inmediato y sin parpadeo:
 - `_includes/base.njk` arma el `<head>` de todas las páginas de Eleventy: `<title>`, `description`, `canonical`, Open Graph y Twitter Card, con los datos de `content/_data/site.json`.
 - Título: usa `seoTitle` si existe; si no, `title` + « | Rodolfo-Freelance» cuando el título tiene 45 caracteres o menos (los largos van sin la marca para que Google no los corte). Las páginas 2+ agregan «– Página N».
 - Los artículos se marcan como `og:type = article` (desde `posts.11tydata.json`).
+- Páginas que no deben aparecer en Google (hoy: `/tu-web/`): `noindex: true` en el front matter (`base.njk` pone `<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">`; `netlify.toml` repite la misma directiva en `X-Robots-Tag` para `/tu-web/*`) y excluirlas del sitemap con `exclude` en `eleventy.config.js`. No las bloquees en `robots.txt`: Google tiene que poder rastrear la página para ver el `noindex`.
 - `plugins/sitemap.js` genera `sitemap.xml` con todas las páginas. Si agregas una pestaña, súmala también a la expresión regular de `priorityFor`.
 
 ### Contenido y tono

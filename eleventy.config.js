@@ -11,7 +11,8 @@ module.exports = function (eleventyConfig) {
     staticPages: [
       { url: "/", priority: 1 },
       { url: "/privacidad.html", priority: 0.3 }
-    ]
+    ],
+    exclude: [/^\/tu-web\//]
   });
 
   /* Filtros de fecha: formato legible en español y formato ISO para <time datetime>. */

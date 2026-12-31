@@ -30,6 +30,12 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
 
+# Página fuera de Google: además de <meta name="robots">, la cabecera X-Robots-Tag la excluye de la indexación.
+[[headers]]
+  for = "/tu-web/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive, nosnippet, noimageindex"
+
 # Caché del navegador para imágenes y fuentes: se guardan 7 días (y se pueden usar 1 día más mientras se revalidan),
 # así cambiar de pestaña en el blog no vuelve a descargar las portadas. Si reemplazas una imagen por otra con el
 # mismo nombre, algunos visitantes podrían ver la anterior hasta 7 días: usa un nombre nuevo en ese caso.
